@@ -21,4 +21,26 @@ Features for Minimum Viable Product: Posts, Comments, Profile
 - The owner of a comment can delete or edit it.
 - The owner of the post can delete comments in case they find them offensive.
 
-## 
+## Search
+- Users can search for other posts or users.
+- Matches post title or substring of content of post.
+- Can also search posts by language.
+- Results display a list of users and/or posts that match the search criteria
+- Bonus: can search by topic tag
+
+## Followers/Following
+- Users can follow other users.
+- They can view the list of users they follow.
+- They can view their own list of followers (but not others' followers lists).
+- Posts of followed users show up in a user's feed.
+
+## Personal Feed
+- An infinite scroll of the latest posts by people the User follows
+- Shows latest comments on User's posts
+- Bonus: show latest annotations on User's posts
+
+## Annotations/Corrections
+- Users with a special role(?) have the ability to highlight post text and provide targeted corrections.
+- Targeted/highlighted text shows specific correction on hover. Clicking opens all corrections in modal.
+- Annotators make request for approval.
+- Once approved, post is marked annotated and *cannot* be edited by anyone (it is now an educational resource, and editing would mess up the annotations). But it can be deleted.
