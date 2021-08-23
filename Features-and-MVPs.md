@@ -42,5 +42,5 @@ Features for Minimum Viable Product: Posts, Comments, Profile
 ## Annotations/Corrections
 - Users with a special role(?) have the ability to highlight post text and provide targeted corrections.
 - Targeted/highlighted text shows specific correction on hover. Clicking opens all corrections in modal.
-- Annotators make request for approval.
+- Annotators make request for approval to post owner.
 - Once approved, post is marked annotated and *cannot* be edited by anyone (it is now an educational resource, and editing would mess up the annotations). But it can be deleted.
