@@ -39,7 +39,7 @@ Features for Minimum Viable Product: Posts, Comments, Profile
 - Shows latest comments on User's posts
 - Bonus: show latest annotations on User's posts
 
-## Annotations/Corrections
+## Bonus: Annotations/Corrections
 - Users with a special role(?) have the ability to highlight post text and provide targeted corrections.
 - Targeted/highlighted text shows specific correction on hover. Clicking opens all corrections in modal.
 - Annotators make request for approval to post owner.
