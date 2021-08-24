@@ -1,1 +1,1 @@
-Welcome to the capstone wiki!
+Welcome to Babeling Book! A blogging site for language learners to practice writing their interests in their target language and receive comments as well as corrections from others who speak the language.
