@@ -23,3 +23,11 @@ As a logged-in user, I want to...
 - ...On my post's page, I want a delete button in case I want to remove my post from the internet forever.
 - ...On my post's page, I want to be able to view other's comments on my post, so I can see what they have to say in response, and see what corrections they have for my grammar/spelling.
 - ...I want to be able to delete comments that I find offensive, so we can all be happy :)
+- ...On others' posts, I want to be able to read its content and reviews, so I can see what other members of the community are saying.
+
+## Comments (logged-in only)
+As a logged-in user on a post's page, I want to...
+
+- ...be able to leave a comment by clicking the 'leave a comment' button, so I can respond to the post and/or provide grammar/spelling corrections.
+- ...be able to edit my comment by clicking a easily visible button, in case I make a mistake.
+- ...be able to delete my comment in case I change my mind.
