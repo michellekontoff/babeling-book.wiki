@@ -1,7 +1,7 @@
 ## Profile (logged in only)
 As a logged-in user, on my profile page, I want to...
 
-# On my profile:
+### On my profile:
 - ...be able to list the languages I can speak so others can know what I am able to help with.
 - ...be able to list the languages I am learning so I others can know what I struggle with.
 - ...provide a brief bio to tell other users about myself and the kinds of things I post about.
@@ -10,7 +10,7 @@ As a logged-in user, on my profile page, I want to...
 - ...see a list of posts I've made, ordered by most recent, so I can see them in one place and click on them to access that post's page.
 - (bonus) ...add a profile picture so others can see my face or what interests me.
 
-# On others' profile:
+### On others' profile:
 - ...see a list of posts they've made, ordered by most recent, so I can see them in one place.
 - ...see their bio, and the languages they know and are learning, so I know what to expect from their posts.
 
