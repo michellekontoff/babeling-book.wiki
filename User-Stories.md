@@ -28,6 +28,6 @@ As a logged-in user, I want to...
 ## Comments (logged-in only)
 As a logged-in user on a post's page, I want to...
 
-- ...be able to leave a comment by clicking the 'leave a comment' button, so I can respond to the post and/or provide grammar/spelling corrections.
+- ...I want to be able to leave a comment by clicking the 'leave a comment' button, so I can respond to the post and/or provide grammar/spelling corrections. I want to write a comment without leaving the page, and see it added in real time.
 - ...be able to edit my comment by clicking a easily visible button, in case I make a mistake.
 - ...be able to delete my comment in case I change my mind.
